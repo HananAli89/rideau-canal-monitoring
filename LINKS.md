@@ -20,7 +20,7 @@
 - **Description:** Web dashboard application
 
 ## Live Dashboard
-- **URL:** _To be added after deployment_
+- **URL:** https://rideau-dashboard-hali27-hbdue9fzbbexcaf6.canadacentral-01.azurewebsites.net
 
 ## Demo
-- **Video Demo:** _To be added_
+- **Video Demo:** [YouTube](https://youtu.be/L7B9xKZqZUU)
