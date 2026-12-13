@@ -266,7 +266,9 @@ A Cosmos DB document for one 5-minute window:
 
 - **Tool:** Claude (claude.ai)
 - **Purpose:** project planning, code generation, and debugging
-- **My own work:** provisioning and configuring every Azure resource (regions, tiers, inputs, outputs, app settings, GitHub deployment); running and testing the pipeline end to end and troubleshooting issues as they came up; the screenshots, the video and its narration; and reviewing, testing and editing all code and documentation.
+- **Extent:**
+  - **AI-assisted:** extending the course IoT lab's connection code into the three-device simulator (drift logic, JSON fix, dry-run mode); structuring the Stream Analytics query in the style of my Assignment 2 query; the dashboard backend and frontend, styled after my Assignment 2 dashboard.
+  - **My own work:** provisioning and configuring every Azure resource (regions, tiers, inputs, outputs, app settings, GitHub deployment); running and testing the pipeline end to end and troubleshooting issues as they came up; the screenshots, the video and its narration; and reviewing, testing, writing and editing all code and documentation.
 
 ## 11. References
 
