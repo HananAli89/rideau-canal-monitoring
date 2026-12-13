@@ -177,7 +177,7 @@ Linux web app on the Free F1 plan with the Node 22 LTS runtime. Cosmos DB settin
 
 ## 6. Video Demonstration
 
-**YouTube (unlisted):** _link to be added_
+- **YouTube Video Demo:** [YouTube](https://youtu.be/L7B9xKZqZUU)
 
 ## 7. Setup Instructions
 
